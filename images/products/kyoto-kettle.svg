@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="kyoto-kettle">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8ede3"/><stop offset="1" stop-color="#ecd6c1"/></linearGradient>
+  <radialGradient id="halo" cx="50%" cy="42%" r="55%"><stop offset="0" stop-color="#c65f3a" stop-opacity=".26"/><stop offset="1" stop-color="#c65f3a" stop-opacity="0"/></radialGradient>
+  <linearGradient id="plinth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf2"/><stop offset="1" stop-color="#d8c8b1"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5dca2"/><stop offset=".45" stop-color="#e7b56e"/><stop offset="1" stop-color="#9b6b2a"/></linearGradient>
+  <linearGradient id="main" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c65f3a"/><stop offset="1" stop-color="#7e3521"/></linearGradient>
+  <linearGradient id="soft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf8"/><stop offset="1" stop-color="#ebdfce"/></linearGradient>
+  <radialGradient id="shadow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#2a1b10" stop-opacity=".34"/><stop offset="1" stop-color="#2a1b10" stop-opacity="0"/></radialGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff5c9" stop-opacity=".95"/><stop offset="1" stop-color="#f4b65c" stop-opacity=".25"/></linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="16"/></filter>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".06"/></feComponentTransfer></filter>
+  
+</defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<rect width="800" height="800" fill="url(#halo)"/>
+<circle cx="595" cy="205" r="205" fill="#c65f3a" opacity=".09"/>
+<circle cx="595" cy="205" r="142" fill="none" stroke="#c65f3a" stroke-opacity=".18" stroke-width="1.5"/>
+<path d="M0 0h330L130 800H0Z" fill="#fff" opacity=".22"/>
+<path d="M520 0h120L330 800H210Z" fill="#fff" opacity=".1"/>
+<ellipse cx="400" cy="678" rx="250" ry="42" fill="url(#shadow)"/>
+<rect x="178" y="618" width="444" height="66" rx="16" fill="url(#plinth)"/>
+<rect x="178" y="618" width="444" height="14" rx="7" fill="#fff" opacity=".55"/>
+<ellipse cx="400" cy="618" rx="222" ry="20" fill="#fff" opacity=".35"/>
+
+  <path d="M506 520c92 22 148-42 126-120-8-28-36-38-25-70" fill="none" stroke="#20201f" stroke-width="22" stroke-linecap="round"/>
+  <path d="M506 520c92 22 148-42 126-120-8-28-36-38-25-70" fill="none" stroke="#4a4844" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+  <path d="M262 444c-74-12-92 108-10 132" fill="none" stroke="#222120" stroke-width="22" stroke-linecap="round"/>
+  <path d="M432 464c22 0 36 10 36 20" fill="none" stroke="url(#gold)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M292 458c0-34 48-54 114-54s114 20 114 54l-16 130c-4 30-42 46-98 46s-94-16-98-46Z" fill="url(#main)"/>
+  <ellipse cx="406" cy="456" rx="114" ry="38" fill="#3a3836"/>
+  <ellipse cx="406" cy="448" rx="94" ry="28" fill="#4b4845"/>
+  <ellipse cx="406" cy="438" rx="34" ry="13" fill="url(#gold)"/>
+  <circle cx="406" cy="422" r="13" fill="url(#gold)"/>
+  <path d="M322 488c8 42 22 84 36 120" stroke="#fff" stroke-opacity=".18" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <path d="M452 506c-4 40-12 76-22 108" stroke="#000" stroke-opacity=".25" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <text x="400" y="574" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="5" fill="#d9b36c" opacity=".85">KYOTO</text>
+<rect width="800" height="800" filter="url(#grain)" opacity=".5"/>
+<text x="400" y="756" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="8" fill="#7e3521" opacity=".55">AARAMBH</text>
+<text x="52" y="62" font-family="Georgia, serif" font-size="17" letter-spacing="3" fill="#7e3521" opacity=".55">N° 08</text>
+<text x="748" y="62" text-anchor="end" font-family="Georgia, serif" font-size="15" letter-spacing="3" fill="#7e3521" opacity=".45">THE CURATED STORE</text>
+</svg>

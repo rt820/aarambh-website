@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="ora-sunglasses">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f0e4"/><stop offset="1" stop-color="#e8dcc9"/></linearGradient>
+  <radialGradient id="halo" cx="50%" cy="42%" r="55%"><stop offset="0" stop-color="#9a6a2f" stop-opacity=".26"/><stop offset="1" stop-color="#9a6a2f" stop-opacity="0"/></radialGradient>
+  <linearGradient id="plinth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf2"/><stop offset="1" stop-color="#d8c8b1"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5dca2"/><stop offset=".45" stop-color="#e3c07a"/><stop offset="1" stop-color="#9b6b2a"/></linearGradient>
+  <linearGradient id="main" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a6a2f"/><stop offset="1" stop-color="#4b321b"/></linearGradient>
+  <linearGradient id="soft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf8"/><stop offset="1" stop-color="#ebdfce"/></linearGradient>
+  <radialGradient id="shadow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#2a1b10" stop-opacity=".34"/><stop offset="1" stop-color="#2a1b10" stop-opacity="0"/></radialGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff5c9" stop-opacity=".95"/><stop offset="1" stop-color="#f4b65c" stop-opacity=".25"/></linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="16"/></filter>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".06"/></feComponentTransfer></filter>
+  
+</defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<rect width="800" height="800" fill="url(#halo)"/>
+<circle cx="595" cy="205" r="205" fill="#9a6a2f" opacity=".09"/>
+<circle cx="595" cy="205" r="142" fill="none" stroke="#9a6a2f" stroke-opacity=".18" stroke-width="1.5"/>
+<path d="M0 0h330L130 800H0Z" fill="#fff" opacity=".22"/>
+<path d="M520 0h120L330 800H210Z" fill="#fff" opacity=".1"/>
+<ellipse cx="400" cy="678" rx="250" ry="42" fill="url(#shadow)"/>
+<rect x="178" y="618" width="444" height="66" rx="16" fill="url(#plinth)"/>
+<rect x="178" y="618" width="444" height="14" rx="7" fill="#fff" opacity=".55"/>
+<ellipse cx="400" cy="618" rx="222" ry="20" fill="#fff" opacity=".35"/>
+
+  <g transform="rotate(-5 400 430)">
+    <path d="M238 382C180 380 150 350 132 318" fill="none" stroke="#7c532e" stroke-width="17" stroke-linecap="round"/>
+    <path d="M562 382C620 380 650 350 668 318" fill="none" stroke="#7c532e" stroke-width="17" stroke-linecap="round"/>
+    <rect x="212" y="352" width="180" height="150" rx="54" fill="#6b4a2b"/>
+    <rect x="408" y="352" width="180" height="150" rx="54" fill="#6b4a2b"/>
+    <rect x="228" y="366" width="148" height="118" rx="46" fill="#143b36"/>
+    <rect x="424" y="366" width="148" height="118" rx="46" fill="#143b36"/>
+    <path d="M250 392c14-20 38-24 54-20" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".3"/>
+    <path d="M446 392c14-20 38-24 54-20" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".3"/>
+    <path d="M266 444c28 22 74 22 100 0" fill="none" stroke="#0a2522" stroke-width="8" opacity=".5"/>
+    <path d="M512 444c28 22 74 22 100 0" fill="none" stroke="#0a2522" stroke-width="8" opacity=".5"/>
+    <path d="M388 382c14-14 38-14 52 0" fill="none" stroke="url(#gold)" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="220" cy="380" r="9" fill="url(#gold)"/><circle cx="582" cy="380" r="9" fill="url(#gold)"/>
+    <g fill="#a97a45" opacity=".75"><ellipse cx="268" cy="372" rx="14" ry="7"/><ellipse cx="332" cy="480" rx="10" ry="6"/><ellipse cx="452" cy="382" rx="12" ry="6"/><ellipse cx="524" cy="474" rx="16" ry="7"/><ellipse cx="356" cy="394" rx="8" ry="5"/></g>
+    <path d="M236 486l-8 22" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <ellipse cx="590" cy="610" rx="70" ry="12" fill="#8f6a45" opacity=".22"/>
+<rect width="800" height="800" filter="url(#grain)" opacity=".5"/>
+<text x="400" y="756" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="8" fill="#4b321b" opacity=".55">AARAMBH</text>
+<text x="52" y="62" font-family="Georgia, serif" font-size="17" letter-spacing="3" fill="#4b321b" opacity=".55">N° 09</text>
+<text x="748" y="62" text-anchor="end" font-family="Georgia, serif" font-size="15" letter-spacing="3" fill="#4b321b" opacity=".45">THE CURATED STORE</text>
+</svg>

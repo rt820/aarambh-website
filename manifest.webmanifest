@@ -1,0 +1,19 @@
+{
+  "name": "Aarambh — The Curated 3D Store",
+  "short_name": "Aarambh",
+  "description": "Step into a premium 3D boutique with Aarav, your Hindi-speaking shopkeeper. Handpicked lifestyle objects, delivered across India.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0c2f31",
+  "theme_color": "#0c2f31",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
